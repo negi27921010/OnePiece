@@ -1,0 +1,155 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-start: #0f0c29;
+  --bg-mid: #302b63;
+  --bg-end: #24243e;
+  --card-bg: rgba(255, 255, 255, 0.06);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --accent: #f857a6;
+  --accent-glow: rgba(248, 87, 166, 0.25);
+  --low: #ffd93d;
+  --high: #ff6b6b;
+  --win: #6bcb77;
+  --text: #f1f1f1;
+  --text-muted: #a0a0a0;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-mid) 50%, var(--bg-end) 100%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.guess-game {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  padding: 2.5rem 2rem;
+  background: var(--card-bg);
+  border-radius: 1.25rem;
+  border: 1px solid var(--card-border);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+}
+
+.guess-game h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.75rem;
+}
+
+.guess-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.guess-input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border: 2px solid var(--card-border);
+  border-radius: 0.6rem;
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--text);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.guess-input::placeholder {
+  color: var(--text-muted);
+}
+
+.guess-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-glow);
+}
+
+.btn {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-guess {
+  background: linear-gradient(135deg, var(--accent), #ff8e8e);
+  color: white;
+}
+
+.btn-again {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+  margin-top: 0.5rem;
+}
+
+.again .attempts {
+  margin-bottom: 0.25rem;
+}
+
+.message {
+  min-height: 1.5rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.message-low {
+  color: var(--low);
+}
+
+.message-high {
+  color: var(--high);
+}
+
+.message-win {
+  color: var(--win);
+  font-size: 1.2rem;
+  margin-top: 0.25rem;
+}
+
+.message-error {
+  color: var(--high);
+}
+
+.attempts {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
