@@ -1,4 +1,4 @@
-# Guess the Number — React
+# OnePiece — Business Workflow
 
 A simple number guessing game built with **React** and **Vite**. Guess a number between 1 and 100; the app tells you if you're too high or too low.
 
